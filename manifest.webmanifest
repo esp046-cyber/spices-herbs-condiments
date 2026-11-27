@@ -1,0 +1,157 @@
+{
+  "id": "/spices-herbs-condiments/",
+  "name": "2026 Spices, Herbs, & Condiments Guide",
+  "short_name": "2026 Spices",
+  "description": "Offline-ready 2026 culinary reference featuring 270+ authentic spices, herbs, condiments, and blends across Filipino, European, Asian, and Arabian cuisines.",
+  "start_url": "/spices-herbs-condiments/",
+  "scope": "/spices-herbs-condiments/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#1C1613",
+  "theme_color": "#C2410C",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "food",
+    "reference",
+    "lifestyle",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/desktop-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Desktop Explore View \u2014 2026 Spices, Herbs, & Condiments Guide"
+    },
+    {
+      "src": "./screenshots/mobile-narrow.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Mobile Explore View \u2014 2026 Spices, Herbs, & Condiments Guide"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Filipino Pantry",
+      "short_name": "Filipino",
+      "description": "Explore 68 Filipino spices, herbs, and condiments",
+      "url": "/spices-herbs-condiments/?region=Filipino",
+      "icons": [
+        {
+          "src": "./icons/icon-96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "European Classics",
+      "short_name": "European",
+      "description": "Explore 66 European spices, herbs, and condiments",
+      "url": "/spices-herbs-condiments/?region=European",
+      "icons": [
+        {
+          "src": "./icons/icon-96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Asian Flavors",
+      "short_name": "Asian",
+      "description": "Explore 70 East, Southeast, and South Asian ingredients",
+      "url": "/spices-herbs-condiments/?region=Asian",
+      "icons": [
+        {
+          "src": "./icons/icon-96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Arabian & MENA",
+      "short_name": "Arabian",
+      "description": "Explore 66 Arabian and Middle Eastern spices and blends",
+      "url": "/spices-herbs-condiments/?region=Arabian",
+      "icons": [
+        {
+          "src": "./icons/icon-96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

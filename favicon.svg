@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="2026 Spices, Herbs, &amp; Condiments Guide">
+  <rect width="512" height="512" rx="112" fill="#1C1613"/>
+  <circle cx="256" cy="256" r="200" fill="#2B1F18" stroke="#F5B942" stroke-width="14"/>
+  <ellipse cx="195" cy="192" rx="76" ry="52" transform="rotate(-38 195 192)" fill="#347C59"/>
+  <line x1="150" y1="150" x2="236" y2="238" stroke="#FAF6F0" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="260,264 294,264 358,148 320,130" fill="#FAF6F0"/>
+  <path d="M128,266 A128,118 0 0,0 384,266 Z" fill="#C2410C"/>
+  <rect x="122" y="252" width="268" height="28" rx="14" fill="#D97706"/>
+  <rect x="196" y="366" width="120" height="24" rx="10" fill="#F5B942"/>
+  <circle cx="246" cy="142" r="16" fill="#F5B942"/>
+</svg>

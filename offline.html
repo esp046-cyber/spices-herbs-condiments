@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#C2410C">
+  <title>Offline — 2026 Spices, Herbs, &amp; Condiments Guide</title>
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --bg: #FAF6F0;
+      --card: #FFFFFF;
+      --text: #1C1613;
+      --muted: #64584F;
+      --accent: #C2410C;
+      --border: #E6DDD2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #16110E;
+        --card: #221A15;
+        --text: #FAF6F0;
+        --muted: #B8A99D;
+        --accent: #EA580C;
+        --border: #382B22;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 440px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    }
+    img { width: 72px; height: 72px; border-radius: 16px; margin-bottom: 16px; }
+    h1 { font-size: 1.4rem; margin-bottom: 8px; }
+    p { color: var(--muted); font-size: 1rem; margin-bottom: 24px; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    a, button {
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid var(--border);
+    }
+    .primary { background: var(--accent); color: #FFF; border-color: var(--accent); }
+    .secondary { background: transparent; color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="./icons/icon-192.png" alt="2026 Spices Guide icon">
+    <h1>You're Currently Offline</h1>
+    <p>No internet connection detected. All 270+ spices, herbs, and condiments are cached once you've opened the main guide.</p>
+    <div class="actions">
+      <button class="primary" onclick="location.reload()">Try Again</button>
+      <a class="secondary" href="./index.html">Open Cached Guide</a>
+    </div>
+  </main>
+</body>
+</html>

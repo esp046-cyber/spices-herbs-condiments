@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>2026 Spices, Herbs, &amp; Condiments Guide</title>
+  <meta name="description" content="Offline-ready 2026 culinary reference featuring 270+ authentic spices, herbs, condiments, and blends across Filipino, European, Asian, and Arabian cuisines.">
+  <link rel="canonical" href="https://esp046-cyber.github.io/spices-herbs-condiments/">
+
+  <!-- Theme & PWA Manifest -->
+  <meta name="theme-color" content="#C2410C" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15110E" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="./manifest.webmanifest">
+
+  <!-- Favicons & Icons -->
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png">
+
+  <!-- iOS / Apple PWA Meta -->
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="2026 Spices">
+  <meta name="mobile-web-app-capable" content="yes">
+
+  <!-- Open Graph & Twitter Social Cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://esp046-cyber.github.io/spices-herbs-condiments/">
+  <meta property="og:title" content="2026 Spices, Herbs, &amp; Condiments Guide">
+  <meta property="og:description" content="Explore 270+ authentic Filipino, European, Asian, and Arabian spices, herbs, condiments, and 2026 culinary trends — works offline.">
+  <meta property="og:image" content="https://esp046-cyber.github.io/spices-herbs-condiments/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026 Spices, Herbs, &amp; Condiments Guide">
+  <meta name="twitter:description" content="270+ authentic global spices, herbs, and condiments across Filipino, European, Asian, and Arabian kitchens.">
+  <meta name="twitter:image" content="https://esp046-cyber.github.io/spices-herbs-condiments/images/og-image.png">
+
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Connectivity & App Status Banners -->
+  <div id="offline-banner" class="status-banner offline" role="status" hidden>
+    <span>Offline Mode — Browsing cached 2026 Spices, Herbs, &amp; Condiments Guide.</span>
+  </div>
+  <div id="update-banner" class="status-banner update" role="status" hidden>
+    <span>A new version of the 2026 Guide is ready.</span>
+    <button id="reload-sw-btn" class="banner-btn" type="button">Update Now</button>
+  </div>
+  <div id="ios-install-tip" class="status-banner ios-tip" role="region" aria-label="iOS Install Tip" hidden>
+    <span>Install on iPhone/iPad: tap <strong>Share</strong> then <strong>Add to Home Screen</strong>.</span>
+    <button id="dismiss-ios-tip" class="banner-btn" type="button" aria-label="Dismiss install tip">Got it</button>
+  </div>
+
+  <!-- Top Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <a href="#explore" class="brand" id="brand-home">
+        <img class="brand-icon" src="./icons/icon-96.png" width="40" height="40" alt="2026 Spices Guide logo">
+        <div class="brand-text">
+          <div class="brand-title">2026 Spices, Herbs, &amp; Condiments</div>
+          <div class="brand-sub">270 Classes • Global Culinary Guide</div>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <button type="button" data-view="explore" aria-current="page">Explore</button>
+        <button type="button" data-view="regions">Regions</button>
+        <button type="button" data-view="compare">Compare (<span class="compare-count-text">0</span>)</button>
+        <button type="button" data-view="saved">Saved (<span class="saved-count-text">0</span>)</button>
+        <button type="button" data-view="trends">2026 Trends</button>
+      </nav>
+
+      <div class="header-actions">
+        <button id="install-btn" class="icon-btn install-btn" type="button" hidden>
+          <span aria-hidden="true">⬇</span> <span>Install</span>
+        </button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle Light / Dark theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="app-main">
+    <!-- VIEW 1: EXPLORE -->
+    <section id="view-explore" class="view-section" aria-label="Explore Spices, Herbs, and Condiments">
+      <div class="hero">
+        <span class="hero-kicker">2026 Global Culinary Edition</span>
+        <h1>2026 Spices, Herbs, &amp; Condiments Guide</h1>
+        <p>Search, filter, compare, and save 270 authentic ingredients across Filipino, European, Asian, and Arabian kitchens — engineered for instant offline access.</p>
+        <div class="hero-stats" aria-label="Dataset summary">
+          <div class="stat-pill"><div class="stat-num" id="stat-total">270</div><div class="stat-lbl">Total Classes</div></div>
+          <div class="stat-pill"><div class="stat-num" id="stat-fil">68</div><div class="stat-lbl">Filipino</div></div>
+          <div class="stat-pill"><div class="stat-num" id="stat-eur">66</div><div class="stat-lbl">European</div></div>
+          <div class="stat-pill"><div class="stat-num" id="stat-asi-ara">136</div><div class="stat-lbl">Asian &amp; Arabian</div></div>
+        </div>
+      </div>
+
+      <div class="controls-panel" role="search" aria-label="Filter guide">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <label for="search-input" class="sr-only">Search spices, herbs, condiments, flavors, or dishes</label>
+          <input id="search-input" class="search-input" type="search" placeholder="Search name, local name, flavor, dish, or pairing (e.g., Achuete, Za'atar, Swicy)..." autocomplete="off">
+          <button id="clear-search" class="clear-search" type="button" aria-label="Clear search" hidden>✕</button>
+        </div>
+
+        <div class="chip-row" role="group" aria-label="Filter by culinary region">
+          <button class="chip" type="button" data-region="All" aria-pressed="true">All Regions</button>
+          <button class="chip" type="button" data-region="Filipino" aria-pressed="false">Filipino</button>
+          <button class="chip" type="button" data-region="European" aria-pressed="false">European</button>
+          <button class="chip" type="button" data-region="Asian" aria-pressed="false">Asian</button>
+          <button class="chip" type="button" data-region="Arabian" aria-pressed="false">Arabian</button>
+        </div>
+
+        <div class="filter-selects">
+          <div class="select-group">
+            <label for="filter-category">Category</label>
+            <select id="filter-category">
+              <option value="All">All Categories</option>
+              <option value="Spice">Spice</option>
+              <option value="Herb">Herb</option>
+              <option value="Condiment">Condiment</option>
+              <option value="Blend & Paste">Blend &amp; Paste</option>
+            </select>
+          </div>
+          <div class="select-group">
+            <label for="filter-flavor">Flavor Note</label>
+            <select id="filter-flavor">
+              <option value="All">All Flavors</option>
+              <option value="Umami">Umami</option>
+              <option value="Citrusy">Citrusy</option>
+              <option value="Smoky">Smoky</option>
+              <option value="Swicy">Swicy / Sweet-Spicy</option>
+              <option value="Earthy">Earthy</option>
+              <option value="Floral">Floral</option>
+              <option value="Tart">Tart / Sour</option>
+              <option value="Herbal">Herbal</option>
+              <option value="Nutty">Nutty</option>
+            </select>
+          </div>
+          <div class="select-group">
+            <label for="filter-heat">Heat Level</label>
+            <select id="filter-heat">
+              <option value="All">Any Heat (0–5)</option>
+              <option value="0">0 — No Heat</option>
+              <option value="1-2">1–2 — Mild / Warm</option>
+              <option value="3">3 — Medium</option>
+              <option value="4-5">4–5 — Hot / Fiery</option>
+            </select>
+          </div>
+          <div class="select-group">
+            <label for="sort-by">Sort By</label>
+            <select id="sort-by">
+              <option value="region">Region &amp; Name</option>
+              <option value="az">Name (A–Z)</option>
+              <option value="za">Name (Z–A)</option>
+              <option value="heat-desc">Heat (High → Low)</option>
+              <option value="heat-asc">Heat (Low → High)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <div id="results-count" class="results-count" aria-live="polite">Loading 270 entries...</div>
+        <button id="reset-filters" class="reset-btn" type="button" hidden>Reset Filters</button>
+      </div>
+
+      <div id="cards-grid" class="cards-grid">
+        <div class="skeleton" aria-hidden="true"></div>
+        <div class="skeleton" aria-hidden="true"></div>
+        <div class="skeleton" aria-hidden="true"></div>
+      </div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <h2>No matching spices, herbs, or condiments</h2>
+        <p>Try broadening your search term or resetting your active region, flavor, or heat filters.</p>
+        <button id="empty-reset-btn" class="card-btn primary" type="button" style="max-width:220px;margin:0 auto;">Show All 270 Entries</button>
+      </div>
+
+      <div id="load-more-wrap" class="load-more-wrap" hidden>
+        <button id="load-more-btn" class="load-more-btn" type="button">Load More Classes</button>
+      </div>
+    </section>
+
+    <!-- VIEW 2: REGIONS -->
+    <section id="view-regions" class="view-section" aria-label="Culinary Regions" hidden>
+      <h2 class="section-heading">Four Culinary Traditions</h2>
+      <p class="section-lead">Jump directly into regional pantries curated for the 2026 edition.</p>
+      <div id="regions-grid" class="region-grid"></div>
+    </section>
+
+    <!-- VIEW 3: COMPARE -->
+    <section id="view-compare" class="view-section" aria-label="Compare Ingredients" hidden>
+      <div class="results-bar">
+        <div>
+          <h2 class="section-heading">Side-by-Side Comparison</h2>
+          <p class="section-lead">Compare up to 3 spices, herbs, or condiments across flavor profile, heat, pairings, and substitutes.</p>
+        </div>
+        <button id="clear-compare-btn" class="reset-btn" type="button" hidden>Clear Comparison</button>
+      </div>
+      <div id="compare-grid" class="compare-grid"></div>
+      <div id="compare-empty" class="empty-state">
+        <h2>Your comparison tray is empty</h2>
+        <p>Tap <strong>Compare</strong> on any card in Explore to line up 2 or 3 ingredients side-by-side.</p>
+        <button class="card-btn primary" type="button" data-goto="explore" style="max-width:220px;margin:0 auto;">Browse Ingredients</button>
+      </div>
+    </section>
+
+    <!-- VIEW 4: SAVED PANTRY -->
+    <section id="view-saved" class="view-section" aria-label="Saved Pantry" hidden>
+      <div class="results-bar">
+        <div>
+          <h2 class="section-heading">Your Saved Pantry</h2>
+          <p class="section-lead">Stored privately on your device for instant offline reference while cooking or shopping.</p>
+        </div>
+        <button id="clear-saved-btn" class="reset-btn" type="button" hidden>Clear All Saved</button>
+      </div>
+      <div id="saved-grid" class="cards-grid"></div>
+      <div id="saved-empty" class="empty-state">
+        <h2>No saved ingredients yet</h2>
+        <p>Tap <strong>Save</strong> on any spice, herb, or condiment to build your personal 2026 kitchen pantry.</p>
+        <button class="card-btn primary" type="button" data-goto="explore" style="max-width:220px;margin:0 auto;">Start Exploring</button>
+      </div>
+    </section>
+
+    <!-- VIEW 5: 2026 TRENDS -->
+    <section id="view-trends" class="view-section" aria-label="2026 Culinary Trends" hidden>
+      <h2 class="section-heading">2026 Spices, Herbs, &amp; Condiments Trends</h2>
+      <p class="section-lead">Six defining movements shaping kitchens, restaurants, and craft pantries in 2026.</p>
+      <div id="trends-grid" class="trends-grid"></div>
+    </section>
+  </main>
+
+  <!-- Detail Modal -->
+  <dialog id="detail-modal" class="detail-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <div>
+        <div id="modal-badges" class="badge-row" style="margin-bottom:8px;"></div>
+        <h2 id="modal-title" class="card-title" style="font-size:1.45rem;"></h2>
+        <div id="modal-local" class="card-local"></div>
+      </div>
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close details">✕</button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+    <div class="modal-footer">
+      <button id="modal-save-btn" class="card-btn" type="button">☆ Save to Pantry</button>
+      <button id="modal-compare-btn" class="card-btn" type="button">⇄ Compare</button>
+      <button id="modal-share-btn" class="card-btn primary" type="button">↗ Share Link</button>
+    </div>
+  </dialog>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="Mobile navigation">
+    <button type="button" data-view="explore" aria-current="page">
+      <span class="nav-ico" aria-hidden="true">🧭</span><span>Explore</span>
+    </button>
+    <button type="button" data-view="regions">
+      <span class="nav-ico" aria-hidden="true">🌍</span><span>Regions</span>
+    </button>
+    <button type="button" data-view="compare">
+      <span class="nav-ico" aria-hidden="true">⇄</span><span>Compare</span>
+      <span class="nav-badge compare-badge" hidden>0</span>
+    </button>
+    <button type="button" data-view="saved">
+      <span class="nav-ico" aria-hidden="true">★</span><span>Saved</span>
+      <span class="nav-badge saved-badge" hidden>0</span>
+    </button>
+    <button type="button" data-view="trends">
+      <span class="nav-ico" aria-hidden="true">✦</span><span>2026</span>
+    </button>
+  </nav>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Datasets & App Logic -->
+  <script src="./js/data-filipino.js" defer></script>
+  <script src="./js/data-european.js" defer></script>
+  <script src="./js/data-asian.js" defer></script>
+  <script src="./js/data-arabian.js" defer></script>
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
